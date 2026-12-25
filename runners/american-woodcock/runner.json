@@ -1,0 +1,65 @@
+{
+  "id": "american-woodcock",
+  "author": "w71800",
+  "type": "color",
+  "tags": [
+    "animal"
+  ],
+  "width": 66,
+  "height": 36,
+  "preview_slot_ms": 180,
+  "unique_poses": 8,
+  "editions": [
+    {
+      "id": "american-woodcock-very-slow",
+      "style": "classic",
+      "repeat": 3,
+      "displayName": {
+        "en": "American Woodcock (⅓×)",
+        "de": "Kanadaschnepfe (⅓×)",
+        "es": "Chocha americana (⅓×)",
+        "fr": "Bécasse d’Amérique (⅓×)",
+        "ja": "アメリカヤマシギ (⅓×)",
+        "ko": "아메리카도요 (⅓×)",
+        "ru": "Американский вальдшнеп (⅓×)",
+        "vi": "Dẽ gà Mỹ (⅓×)",
+        "zh-Hans": "美洲丘鹬（極慢速）",
+        "zh-Hant": "美洲鷸（極慢速）"
+      }
+    },
+    {
+      "id": "american-woodcock-pixel",
+      "style": "pixel",
+      "repeat": 3,
+      "displayName": {
+        "en": "American Woodcock (Pixel, ⅓×)",
+        "de": "Kanadaschnepfe (Pixel, ⅓×)",
+        "es": "Chocha americana (Pixel, ⅓×)",
+        "fr": "Bécasse d’Amérique (Pixel, ⅓×)",
+        "ja": "アメリカヤマシギ (Pixel, ⅓×)",
+        "ko": "아메리카도요 (Pixel, ⅓×)",
+        "ru": "Американский вальдшнеп (Pixel, ⅓×)",
+        "vi": "Dẽ gà Mỹ (Pixel, ⅓×)",
+        "zh-Hans": "美洲丘鹬（像素版・极慢速）",
+        "zh-Hant": "美洲鷸（像素版・極慢速）"
+      }
+    },
+    {
+      "id": "american-woodcock-storybook",
+      "style": "storybook",
+      "repeat": 3,
+      "displayName": {
+        "en": "American Woodcock (Storybook, ⅓×)",
+        "de": "Kanadaschnepfe (Storybook, ⅓×)",
+        "es": "Chocha americana (Storybook, ⅓×)",
+        "fr": "Bécasse d’Amérique (Storybook, ⅓×)",
+        "ja": "アメリカヤマシギ (Storybook, ⅓×)",
+        "ko": "아메리카도요 (Storybook, ⅓×)",
+        "ru": "Американский вальдшнеп (Storybook, ⅓×)",
+        "vi": "Dẽ gà Mỹ (Storybook, ⅓×)",
+        "zh-Hans": "美洲丘鹬（绘本版・极慢速）",
+        "zh-Hant": "美洲鷸（繪本版・極慢速）"
+      }
+    }
+  ]
+}
