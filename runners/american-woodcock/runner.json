@@ -11,20 +11,41 @@
   "unique_poses": 8,
   "editions": [
     {
-      "id": "american-woodcock-very-slow",
-      "style": "classic",
-      "repeat": 3,
+      "id": "american-woodcock-classic-smooth",
+      "style": "classic-smooth",
+      "unique_poses": 16,
+      "repeat": 1,
+      "preview_slot_ms": 180,
       "displayName": {
-        "en": "American Woodcock (⅓×)",
-        "de": "Kanadaschnepfe (⅓×)",
-        "es": "Chocha americana (⅓×)",
-        "fr": "Bécasse d’Amérique (⅓×)",
-        "ja": "アメリカヤマシギ (⅓×)",
-        "ko": "아메리카도요 (⅓×)",
-        "ru": "Американский вальдшнеп (⅓×)",
-        "vi": "Dẽ gà Mỹ (⅓×)",
-        "zh-Hans": "美洲丘鹬（極慢速）",
-        "zh-Hant": "美洲鷸（極慢速）"
+        "en": "American Woodcock (Classic Smooth)",
+        "de": "Kanadaschnepfe (Classic Smooth)",
+        "es": "Chocha americana (Classic Smooth)",
+        "fr": "Bécasse d’Amérique (Classic Smooth)",
+        "ja": "アメリカヤマシギ (Classic Smooth)",
+        "ko": "아메리카도요 (Classic Smooth)",
+        "ru": "Американский вальдшнеп (Classic Smooth)",
+        "vi": "Dẽ gà Mỹ (Classic Smooth)",
+        "zh-Hans": "美洲丘鹬（原版・流畅）",
+        "zh-Hant": "美洲鷸（原版・流暢）"
+      }
+    },
+    {
+      "id": "american-woodcock-rounded",
+      "style": "rounded",
+      "unique_poses": 16,
+      "repeat": 1,
+      "preview_slot_ms": 180,
+      "displayName": {
+        "en": "American Woodcock (Rounded)",
+        "de": "Kanadaschnepfe (Rounded)",
+        "es": "Chocha americana (Rounded)",
+        "fr": "Bécasse d’Amérique (Rounded)",
+        "ja": "アメリカヤマシギ (Rounded)",
+        "ko": "아메리카도요 (Rounded)",
+        "ru": "Американский вальдшнеп (Rounded)",
+        "vi": "Dẽ gà Mỹ (Rounded)",
+        "zh-Hans": "美洲丘鹬（圆润版）",
+        "zh-Hant": "美洲鷸（圓潤版）"
       }
     },
     {

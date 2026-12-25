@@ -8,11 +8,12 @@ Original animated animals for the macOS menu bar, made for [RunCat Neo](https://
 
 Inspired by the American woodcock's characteristic rocking walk: alternate steps, plant the foot, lower and shift the body, then rise again. No jumping.
 
-**Start with the very slow edition** for the most relaxed version of the walk.
+**Start with Classic Smooth or Rounded** for a smoother walk, or choose Pixel/Storybook for the longer very-slow cycle.
 
 | Preview | Edition | Download |
 | --- | --- | --- |
-| ![Very slow classic woodcock](runners/american-woodcock/previews/american-woodcock-very-slow.gif) | Classic · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-very-slow.zip?raw=true) |
+| ![Classic smooth woodcock](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | Classic · Smooth (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
+| ![Rounded woodcock](runners/american-woodcock/previews/american-woodcock-rounded.gif) | Rounded · Smooth (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
 | ![Pixel woodcock](runners/american-woodcock/previews/american-woodcock-pixel.gif) | Pixel art · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![Storybook woodcock](runners/american-woodcock/previews/american-woodcock-storybook.gif) | Storybook · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,9 +30,9 @@ This collection is made for RunCat Neo's custom-runner ZIP format. It does not m
 ## Animation specs
 
 - 66 × 36 px transparent, non-interlaced PNG frames.
-- Eight distinct poses per walk cycle, four for each leg.
-- All included editions have three slots per pose (24 frames per cycle).
-- The art styles share the same motion sequence. The pixel edition uses a 33 × 18 logical pixel grid at 2× scale.
+- Classic Smooth and Rounded have 16 distinct poses per cycle (eight per leg).
+- Pixel and Storybook retain eight original poses, repeated three times for a 24-frame cycle.
+- The 16-frame editions add intermediate rocking poses; the pixel edition uses a 33 × 18 logical pixel grid at 2× scale.
 
 ## Source and development
 

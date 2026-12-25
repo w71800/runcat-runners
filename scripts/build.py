@@ -89,6 +89,7 @@ def process(config_path, check_only):
         downloads.mkdir(exist_ok=True)
         previews.mkdir(exist_ok=True)
     for edition in config["editions"]:
+        count = edition.get("unique_poses", config["unique_poses"])
         slug, style, repeat = edition["id"], edition["style"], edition["repeat"]
         require(SLUG.fullmatch(slug) and slug not in seen and SLUG.fullmatch(style),
                 f"{config_path}: invalid or duplicate edition")
@@ -106,7 +107,7 @@ def process(config_path, check_only):
             members[f"frames/{slug}-frame-{i}.png"] = poses[i // repeat]
         zip_path = downloads / f"{slug}.zip"
         gif_path = previews / f"{slug}.gif"
-        delay = config["preview_slot_ms"] * repeat
+        delay = edition.get("preview_slot_ms", config["preview_slot_ms"]) * repeat
         require(delay > 0 and delay % 10 == 0, f"{slug}: GIF delay must be a multiple of 10 ms")
         if not check_only:
             write_zip(zip_path, members)

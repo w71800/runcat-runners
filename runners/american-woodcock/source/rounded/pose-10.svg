@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="36" viewBox="0 0 66 36">
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path d="M24.591 22.680 Q22.959 27.992 23.000 32.000 L27.350 32.000" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M24.591 22.680 Q22.959 27.992 23.000 32.000 L27.350 32.000" fill="none" stroke="#AC754C" stroke-width="2.3"/><path d="M30.091 22.636 Q30.253 26.891 32.400 30.100 L36.750 30.450" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M30.091 22.636 Q30.253 26.891 32.400 30.100 L36.750 30.450" fill="none" stroke="#C18C72" stroke-width="2.3"/>
+        <g transform="translate(-0.65 -0.05) rotate(-0.45 29 17.5) translate(0 -1.5)">
+<path d="M46 13.5 L63.3 22 L62.6 24.1 L45.3 17.6 Z" fill="#C18C72" stroke="#50392D" stroke-width="1.4"/>
+<!-- a soft, plump silhouette -->
+<path d="M4.8 21.6 L10.4 18.4 Q14.6 10.2 26.8 9.5 Q30.1 3.8 37.6 3.8 Q45.4 3.8 48.1 10.2 Q50 15.1 47.3 22 Q44.4 29.8 32.5 30 Q18.4 30.5 11.2 25.2 Z" fill="#D6A063" stroke="#50392D" stroke-width="1.65"/>
+<path d="M31.2 15.7 Q38.3 19 47.9 14.9 Q47.7 24.2 41.1 27.5 Q33.4 31.2 21.5 27.7 Q31.5 25 31.2 15.7 Z" fill="#F3D8A8"/>
+<path d="M14.1 19.4 Q19.2 13.3 26.9 13.9 Q32.7 14.4 31.8 19.4 Q29.9 23.7 24.4 25 Q18.1 25.5 14.1 19.4 Z" fill="#AC754C"/>
+<path d="M17.6 18.9 Q21.1 17.1 25.5 17.1" stroke="#50392D" stroke-width="1.45" fill="none"/>
+<!-- recognizable woodcock crown, not a separate round cartoon head -->
+<path d="M29.9 7.6 Q35.1 2.9 40.8 4.6 L44 6.2 Q36.4 6.2 31.3 9.8 Z" fill="#50392D"/>
+<circle cx="41.4" cy="11.5" r="3.1" fill="#50392D"/>
+<circle cx="42.3" cy="10.6" r=".9" fill="#F3D8A8"/>
+</g>
+      </g>
+    </svg>

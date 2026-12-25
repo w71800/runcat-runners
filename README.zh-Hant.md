@@ -8,11 +8,12 @@
 
 以美洲鷸特有的搖擺步態為靈感，將雙腳交替踏步、著地、身體下壓與恢復高度編成循環動畫。不做跳躍，而是保留牠一頓一頓向前走的特色。
 
-**第一次使用推薦極慢速版**，較能呈現美洲鷸悠閒的步行節奏。
+**推薦先試原版流暢與圓潤版**；若偏好較長的循環，可選像素或繪本極慢速版。
 
 | 動畫預覽 | 版本 | 下載 |
 | --- | --- | --- |
-| ![極慢速版](runners/american-woodcock/previews/american-woodcock-very-slow.gif) | 原版畫風 · 極慢速（24 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-very-slow.zip?raw=true) |
+| ![原版流暢版](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | 原版彩色 · 流暢（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
+| ![圓潤流暢版](runners/american-woodcock/previews/american-woodcock-rounded.gif) | 圓潤版 · 流暢（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
 | ![像素版](runners/american-woodcock/previews/american-woodcock-pixel.gif) | 像素版 · 極慢速（24 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![繪本版](runners/american-woodcock/previews/american-woodcock-storybook.gif) | 繪本版 · 極慢速（24 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,13 +30,13 @@
 ## 動畫規格
 
 - 66 × 36 px、透明背景、非交錯掃描 PNG。
-- 每個完整步態循環共有八種姿勢，每隻腳四個動作。
-- 極慢速：每個姿勢重複 3 次，共 24 幀。
+- 原版流暢及圓潤版：16 個不同姿勢，每隻腳八個動作。
+- 像素與繪本極慢速版：8 種姿勢各重複 3 次，共 24 幀。
 - 像素與繪本版共用原步態分鏡，像素版為 33 × 18 邏輯像素放大兩倍。
 
 ## 原始素材與建置
 
-[原始素材](runners/american-woodcock/source/) 包含三種畫風各八張可編輯 SVG 與對應的 PNG，標準輸出以 PNG 為準。各版本名稱、作者、速度與尺寸可在 [runner.json](runners/american-woodcock/runner.json) 調整。
+[原始素材](runners/american-woodcock/source/) 包含四款現行動畫的可編輯 SVG 與對應 PNG（舊原版 8 幀素材也保留於 source/classic），標準輸出以 PNG 為準。各版本名稱、作者、速度與尺寸可在 [runner.json](runners/american-woodcock/runner.json) 調整。
 
 ```sh
 python3 -m venv .venv
