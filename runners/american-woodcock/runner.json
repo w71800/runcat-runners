@@ -51,6 +51,26 @@
       "width": 68
     },
     {
+      "id": "american-woodcock-rounded-ground",
+      "style": "rounded-ground",
+      "unique_poses": 16,
+      "repeat": 1,
+      "preview_slot_ms": 180,
+      "displayName": {
+        "en": "American Woodcock (Rounded Ground)",
+        "de": "Kanadaschnepfe (Rounded Ground)",
+        "es": "Chocha americana (Rounded Ground)",
+        "fr": "Bécasse d’Amérique (Rounded Ground)",
+        "ja": "アメリカヤマシギ (Rounded Ground)",
+        "ko": "아메리카도요 (Rounded Ground)",
+        "ru": "Американский вальдшнеп (Rounded Ground)",
+        "vi": "Dẽ gà Mỹ (Rounded Ground)",
+        "zh-Hans": "美洲丘鹬（圆润版・地面同步）",
+        "zh-Hant": "美洲鷸（圓潤版・地面同步）"
+      },
+      "width": 68
+    },
+    {
       "id": "american-woodcock-pixel",
       "style": "pixel",
       "repeat": 1,

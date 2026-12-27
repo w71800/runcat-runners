@@ -8,12 +8,13 @@ Original animated animals for the macOS menu bar, made for [RunCat Neo](https://
 
 Inspired by the American woodcock's characteristic rocking walk: alternate steps, plant the foot, lower and shift the body, then rise again. No jumping.
 
-**Choose your favorite illustration style.** Classic, Pixel and Storybook feature synchronized moving ground; Rounded retains its existing animation.
+**Choose your favorite illustration style.** Classic, Rounded Ground, Pixel and Storybook feature synchronized moving ground; Rounded Gallery preserves the original official animation.
 
 | Preview | Edition | Download |
 | --- | --- | --- |
 | ![Classic smooth woodcock](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | Classic · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
 | ![Rounded woodcock](runners/american-woodcock/previews/american-woodcock-rounded.gif) | Rounded · Gallery (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
+| ![Rounded woodcock with moving ground](runners/american-woodcock/previews/american-woodcock-rounded-ground.gif) | Rounded · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded-ground.zip?raw=true) |
 | ![Pixel woodcock](runners/american-woodcock/previews/american-woodcock-pixel.gif) | Pixel art · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![Storybook woodcock](runners/american-woodcock/previews/american-woodcock-storybook.gif) | Storybook · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,9 +30,9 @@ This collection is made for RunCat Neo's custom-runner ZIP format. It does not m
 
 ## Animation specs
 
-- Transparent, non-interlaced PNGs: Classic 65 × 36, Pixel 62 × 36, Storybook 65 × 36, Rounded 68 × 36 px.
-- All four editions use 16 distinct poses per cycle (eight per leg).
-- Classic, Pixel and Storybook use moving ground synchronized with planted feet.
+- Transparent, non-interlaced PNGs: Classic 65 × 36, Pixel 62 × 36, Storybook 65 × 36, both Rounded editions 68 × 36 px.
+- All five editions use 16 distinct poses per cycle (eight per leg).
+- Classic, Rounded Ground, Pixel and Storybook use moving ground synchronized with planted feet.
 - Pixel uses a 31 × 18 logical pixel grid at 2× scale.
 
 ## Source and development

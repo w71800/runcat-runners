@@ -8,12 +8,13 @@
 
 以美洲鷸特有的搖擺步態為靈感，將雙腳交替踏步、著地、身體下壓與恢復高度編成循環動畫。不做跳躍，而是保留牠一頓一頓向前走的特色。
 
-**依喜好選擇畫風。** 經典、像素與繪本版加入腳掌同步的移動地面；圓潤版維持現有動畫。
+**依喜好選擇畫風。** 經典、圓潤地面、像素與繪本版加入腳掌同步的移動地面；官方 Gallery 圓潤版保留原動畫。
 
 | 動畫預覽 | 版本 | 下載 |
 | --- | --- | --- |
 | ![原版流暢版](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | 經典版 · 緊湊地面（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
 | ![圓潤流暢版](runners/american-woodcock/previews/american-woodcock-rounded.gif) | 圓潤版 · 官方 Gallery（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
+| ![圓潤地面版](runners/american-woodcock/previews/american-woodcock-rounded-ground.gif) | 圓潤版 · 地面同步（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded-ground.zip?raw=true) |
 | ![像素版](runners/american-woodcock/previews/american-woodcock-pixel.gif) | 像素版 · 緊湊地面（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![繪本版](runners/american-woodcock/previews/american-woodcock-storybook.gif) | 繪本版 · 緊湊地面（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,14 +30,14 @@
 
 ## 動畫規格
 
-- 透明背景、非交錯掃描 PNG：經典版 65 × 36、像素版 62 × 36、繪本版 65 × 36、圓潤版 68 × 36 px。
-- 四款皆有 16 個獨立姿勢，每隻腳八個動作。
-- 經典、像素與繪本版的著地腳掌會與地面同步向後移動。
+- 透明背景、非交錯掃描 PNG：經典版 65 × 36、像素版 62 × 36、繪本版 65 × 36、兩款圓潤版 68 × 36 px。
+- 五款皆有 16 個獨立姿勢，每隻腳八個動作。
+- 經典、圓潤地面、像素與繪本版的著地腳掌會與地面同步向後移動。
 - 像素版使用 31 × 18 邏輯像素格放大兩倍。
 
 ## 原始素材與建置
 
-[原始素材](runners/american-woodcock/source/) 包含四款現行動畫的可編輯 SVG 與對應 PNG（舊原版 8 幀素材也保留於 source/classic），標準輸出以 PNG 為準。各版本名稱、作者、速度與尺寸可在 [runner.json](runners/american-woodcock/runner.json) 調整。
+[原始素材](runners/american-woodcock/source/) 包含五款現行動畫的可編輯 SVG 與對應 PNG（舊原版 8 幀素材也保留於 source/classic），標準輸出以 PNG 為準。各版本名稱、作者、速度與尺寸可在 [runner.json](runners/american-woodcock/runner.json) 調整。
 
 ```sh
 python3 -m venv .venv
