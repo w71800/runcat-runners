@@ -1,17 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="66" height="36" viewBox="0 0 66 36">
-      <g stroke-linecap="round" stroke-linejoin="round">
-        <path d="M24.591 22.680 Q22.959 27.992 23.000 32.000 L27.350 32.000" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M24.591 22.680 Q22.959 27.992 23.000 32.000 L27.350 32.000" fill="none" stroke="#AC754C" stroke-width="2.3"/><path d="M30.091 22.636 Q30.253 26.891 32.400 30.100 L36.750 30.450" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M30.091 22.636 Q30.253 26.891 32.400 30.100 L36.750 30.450" fill="none" stroke="#C18C72" stroke-width="2.3"/>
-        <g transform="translate(-0.65 -0.05) rotate(-0.45 29 17.5) translate(0 -1.5)">
-<path d="M46 13.5 L63.3 22 L62.6 24.1 L45.3 17.6 Z" fill="#C18C72" stroke="#50392D" stroke-width="1.4"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="36" viewBox="0.9347222222222271 0.925 65.56805555555555 34.7125">
+      <g stroke-linecap="round" stroke-linejoin="round"><path d="M23.496 22.700 Q21.586 29.027 21.300 33.800 L25.650 33.800" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M23.496 22.700 Q21.586 29.027 21.300 33.800 L25.650 33.800" fill="none" stroke="#AC754C" stroke-width="2.3"/><path d="M29.021 22.700 Q30.457 29.027 34.100 33.800 L38.450 33.800" fill="none" stroke="#50392D" stroke-width="3.5"/><path d="M29.021 22.700 Q30.457 29.027 34.100 33.800 L38.450 33.800" fill="none" stroke="#C18C72" stroke-width="2.3"/>
+      <g transform="translate(-1.656 0.0) rotate(0 29 17.5) translate(0 -1.5)">
+<path d="M46.000 13.500 L63.300 22.000 L62.600 24.100 L45.300 17.600 Z" fill="#C18C72" stroke="#50392D" stroke-width="1.4"/>
 <!-- a soft, plump silhouette -->
-<path d="M4.8 21.6 L10.4 18.4 Q14.6 10.2 26.8 9.5 Q30.1 3.8 37.6 3.8 Q45.4 3.8 48.1 10.2 Q50 15.1 47.3 22 Q44.4 29.8 32.5 30 Q18.4 30.5 11.2 25.2 Z" fill="#D6A063" stroke="#50392D" stroke-width="1.65"/>
-<path d="M31.2 15.7 Q38.3 19 47.9 14.9 Q47.7 24.2 41.1 27.5 Q33.4 31.2 21.5 27.7 Q31.5 25 31.2 15.7 Z" fill="#F3D8A8"/>
-<path d="M14.1 19.4 Q19.2 13.3 26.9 13.9 Q32.7 14.4 31.8 19.4 Q29.9 23.7 24.4 25 Q18.1 25.5 14.1 19.4 Z" fill="#AC754C"/>
-<path d="M17.6 18.9 Q21.1 17.1 25.5 17.1" stroke="#50392D" stroke-width="1.45" fill="none"/>
+<path d="M4.720 21.600 L10.320 18.400 Q14.520 10.200 26.759 9.500 Q30.074 3.800 37.598 3.800 Q45.400 3.800 48.100 10.200 Q50.000 15.100 47.300 22.000 Q44.400 29.800 32.484 30.000 Q18.326 30.500 11.120 25.200 Z" fill="#D6A063" stroke="#50392D" stroke-width="1.65"/>
+<path d="M31.179 15.700 Q38.299 19.000 47.900 14.900 Q47.700 24.200 41.100 27.500 Q33.387 31.200 21.436 27.700 Q31.480 25.000 31.179 15.700 Z" fill="#F3D8A8"/>
+<path d="M14.020 19.400 Q19.128 13.300 26.860 13.900 Q32.685 14.400 31.781 19.400 Q29.873 23.700 24.348 25.000 Q18.025 25.500 14.020 19.400 Z" fill="#AC754C"/>
+<path d="M17.524 18.900 Q21.035 17.100 25.453 17.100" stroke="#50392D" stroke-width="1.45" fill="none"/>
 <!-- recognizable woodcock crown, not a separate round cartoon head -->
-<path d="M29.9 7.6 Q35.1 2.9 40.8 4.6 L44 6.2 Q36.4 6.2 31.3 9.8 Z" fill="#50392D"/>
+<path d="M29.873 7.600 Q35.093 2.900 40.800 4.600 L44.000 6.200 Q36.396 6.200 31.279 9.800 Z" fill="#50392D"/>
 <circle cx="41.4" cy="11.5" r="3.1" fill="#50392D"/>
 <circle cx="42.3" cy="10.6" r=".9" fill="#F3D8A8"/>
-</g>
-      </g>
+</g></g>
     </svg>

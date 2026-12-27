@@ -13,7 +13,7 @@
 | 動畫預覽 | 版本 | 下載 |
 | --- | --- | --- |
 | ![原版流暢版](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | 原版彩色 · 流暢（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
-| ![圓潤流暢版](runners/american-woodcock/previews/american-woodcock-rounded.gif) | 圓潤版 · 流暢（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
+| ![圓潤流暢版](runners/american-woodcock/previews/american-woodcock-rounded.gif) | 圓潤版 · 官方 Gallery（16 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
 | ![像素版](runners/american-woodcock/previews/american-woodcock-pixel.gif) | 像素版 · 極慢速（24 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![繪本版](runners/american-woodcock/previews/american-woodcock-storybook.gif) | 繪本版 · 極慢速（24 幀） | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,7 +29,7 @@
 
 ## 動畫規格
 
-- 66 × 36 px、透明背景、非交錯掃描 PNG。
+- 透明背景、非交錯掃描 PNG：圓潤版（官方 Gallery 版本）為 68 × 36 px；其餘版本為 66 × 36 px。
 - 原版流暢及圓潤版：16 個不同姿勢，每隻腳八個動作。
 - 像素與繪本極慢速版：8 種姿勢各重複 3 次，共 24 幀。
 - 像素與繪本版共用原步態分鏡，像素版為 33 × 18 邏輯像素放大兩倍。

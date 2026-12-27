@@ -89,6 +89,8 @@ def process(config_path, check_only):
         downloads.mkdir(exist_ok=True)
         previews.mkdir(exist_ok=True)
     for edition in config["editions"]:
+        size = (edition.get("width", config["width"]), config["height"])
+        require(10 <= size[0] <= 100 and size[1] == 36, f"{config_path}: invalid edition dimensions")
         count = edition.get("unique_poses", config["unique_poses"])
         slug, style, repeat = edition["id"], edition["style"], edition["repeat"]
         require(SLUG.fullmatch(slug) and slug not in seen and SLUG.fullmatch(style),

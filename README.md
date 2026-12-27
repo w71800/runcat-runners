@@ -13,7 +13,7 @@ Inspired by the American woodcock's characteristic rocking walk: alternate steps
 | Preview | Edition | Download |
 | --- | --- | --- |
 | ![Classic smooth woodcock](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | Classic · Smooth (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
-| ![Rounded woodcock](runners/american-woodcock/previews/american-woodcock-rounded.gif) | Rounded · Smooth (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
+| ![Rounded woodcock](runners/american-woodcock/previews/american-woodcock-rounded.gif) | Rounded · Gallery (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
 | ![Pixel woodcock](runners/american-woodcock/previews/american-woodcock-pixel.gif) | Pixel art · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
 | ![Storybook woodcock](runners/american-woodcock/previews/american-woodcock-storybook.gif) | Storybook · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
@@ -29,7 +29,7 @@ This collection is made for RunCat Neo's custom-runner ZIP format. It does not m
 
 ## Animation specs
 
-- 66 × 36 px transparent, non-interlaced PNG frames.
+- Transparent, non-interlaced PNG frames: 68 × 36 px for Rounded (the official Gallery version); 66 × 36 px for the other editions.
 - Classic Smooth and Rounded have 16 distinct poses per cycle (eight per leg).
 - Pixel and Storybook retain eight original poses, repeated three times for a 24-frame cycle.
 - The 16-frame editions add intermediate rocking poses; the pixel edition uses a 33 × 18 logical pixel grid at 2× scale.
