@@ -17,17 +17,18 @@
       "repeat": 1,
       "preview_slot_ms": 180,
       "displayName": {
-        "en": "American Woodcock (Classic Smooth)",
-        "de": "Kanadaschnepfe (Classic Smooth)",
-        "es": "Chocha americana (Classic Smooth)",
-        "fr": "Bécasse d’Amérique (Classic Smooth)",
-        "ja": "アメリカヤマシギ (Classic Smooth)",
-        "ko": "아메리카도요 (Classic Smooth)",
-        "ru": "Американский вальдшнеп (Classic Smooth)",
-        "vi": "Dẽ gà Mỹ (Classic Smooth)",
-        "zh-Hans": "美洲丘鹬（原版・流畅）",
-        "zh-Hant": "美洲鷸（原版・流暢）"
-      }
+        "en": "American Woodcock (Classic Ground)",
+        "de": "Kanadaschnepfe (Classic Ground)",
+        "es": "Chocha americana (Classic Ground)",
+        "fr": "Bécasse d’Amérique (Classic Ground)",
+        "ja": "アメリカヤマシギ (Classic Ground)",
+        "ko": "아메리카도요 (Classic Ground)",
+        "ru": "Американский вальдшнеп (Classic Ground)",
+        "vi": "Dẽ gà Mỹ (Classic Ground)",
+        "zh-Hans": "美洲丘鹬（经典版・紧凑地面）",
+        "zh-Hant": "美洲鷸（經典版・緊湊地面）"
+      },
+      "width": 65
     },
     {
       "id": "american-woodcock-rounded",
@@ -52,36 +53,42 @@
     {
       "id": "american-woodcock-pixel",
       "style": "pixel",
-      "repeat": 3,
+      "repeat": 1,
       "displayName": {
-        "en": "American Woodcock (Pixel, ⅓×)",
-        "de": "Kanadaschnepfe (Pixel, ⅓×)",
-        "es": "Chocha americana (Pixel, ⅓×)",
-        "fr": "Bécasse d’Amérique (Pixel, ⅓×)",
-        "ja": "アメリカヤマシギ (Pixel, ⅓×)",
-        "ko": "아메리카도요 (Pixel, ⅓×)",
-        "ru": "Американский вальдшнеп (Pixel, ⅓×)",
-        "vi": "Dẽ gà Mỹ (Pixel, ⅓×)",
-        "zh-Hans": "美洲丘鹬（像素版・极慢速）",
-        "zh-Hant": "美洲鷸（像素版・極慢速）"
-      }
+        "en": "American Woodcock (Pixel Ground)",
+        "de": "Kanadaschnepfe (Pixel Ground)",
+        "es": "Chocha americana (Pixel Ground)",
+        "fr": "Bécasse d’Amérique (Pixel Ground)",
+        "ja": "アメリカヤマシギ (Pixel Ground)",
+        "ko": "아메리카도요 (Pixel Ground)",
+        "ru": "Американский вальдшнеп (Pixel Ground)",
+        "vi": "Dẽ gà Mỹ (Pixel Ground)",
+        "zh-Hans": "美洲丘鹬（像素版・紧凑地面）",
+        "zh-Hant": "美洲鷸（像素版・緊湊地面）"
+      },
+      "width": 62,
+      "unique_poses": 16,
+      "preview_slot_ms": 180
     },
     {
       "id": "american-woodcock-storybook",
       "style": "storybook",
-      "repeat": 3,
+      "repeat": 1,
       "displayName": {
-        "en": "American Woodcock (Storybook, ⅓×)",
-        "de": "Kanadaschnepfe (Storybook, ⅓×)",
-        "es": "Chocha americana (Storybook, ⅓×)",
-        "fr": "Bécasse d’Amérique (Storybook, ⅓×)",
-        "ja": "アメリカヤマシギ (Storybook, ⅓×)",
-        "ko": "아메리카도요 (Storybook, ⅓×)",
-        "ru": "Американский вальдшнеп (Storybook, ⅓×)",
-        "vi": "Dẽ gà Mỹ (Storybook, ⅓×)",
-        "zh-Hans": "美洲丘鹬（绘本版・极慢速）",
-        "zh-Hant": "美洲鷸（繪本版・極慢速）"
-      }
+        "en": "American Woodcock (Storybook Ground)",
+        "de": "Kanadaschnepfe (Storybook Ground)",
+        "es": "Chocha americana (Storybook Ground)",
+        "fr": "Bécasse d’Amérique (Storybook Ground)",
+        "ja": "アメリカヤマシギ (Storybook Ground)",
+        "ko": "아메리카도요 (Storybook Ground)",
+        "ru": "Американский вальдшнеп (Storybook Ground)",
+        "vi": "Dẽ gà Mỹ (Storybook Ground)",
+        "zh-Hans": "美洲丘鹬（绘本版・紧凑地面）",
+        "zh-Hant": "美洲鷸（繪本版・緊湊地面）"
+      },
+      "width": 65,
+      "unique_poses": 16,
+      "preview_slot_ms": 180
     }
   ]
 }

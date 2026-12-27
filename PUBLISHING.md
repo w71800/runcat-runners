@@ -81,9 +81,9 @@ runcat-runners/
         └── previews/
 ```
 
-- `source/<style>/pose-N.svg` 是可編輯的圖形原稿；`pose-N.png` 是經確認的最終影格。原版流暢與圓潤各 16 張，像素與繪本各 8 張，按 pose-0 起遞增排列。保留 source/classic 舊原版素材。
-- 預覽 GIF 以及下載 ZIP 均由建置程式根據最終 PNG 產生。SVG 原稿若有改動，需自行匯出該 edition 對應尺寸的 RGBA 非交錯 PNG，確認透明背景後覆蓋相應 PNG，再執行建置。原版流暢及繪本 SVG 為四倍畫布；圓潤 SVG 使用 68 × 36 畫布，像素 SVG 使用 66 × 36 畫布。請依最終解析度匯出。
-- `runner.json` 的 `repeat` 決定每個動作在 ZIP 中占多少個影格。各 edition 可用 `unique_poses` 覆蓋全域姿勢數，並用 `width` 覆蓋全域寬度。原版流暢與圓潤為 16 × 1；像素與繪本為 8 × 3（24 幀）。預覽使用固定的 180 ms 基準時間乘以重複倍數，不代表實際 CPU 播放速度。
+- `source/<style>/pose-N.svg` 是可編輯的圖形原稿；`pose-N.png` 是經確認的最終影格。四款各 16 張，按 pose-0 起遞增排列。保留 source/classic 舊原版素材。
+- 預覽 GIF 以及下載 ZIP 均由建置程式根據最終 PNG 產生。SVG 原稿若有改動，需依各 edition 設定匯出指定尺寸的 RGBA 非交錯 PNG，確認透明背景後覆蓋相應 PNG，再執行建置。經典及繪本 SVG 為四倍畫布；圓潤與像素 SVG 使用各自的最終尺寸（68 × 36 與 62 × 36）。請依最終解析度匯出。
+- `runner.json` 的 `repeat` 決定每個動作在 ZIP 中占多少個影格。各 edition 可用 `unique_poses` 與 `width` 覆蓋全域設定。四款目前皆為 16 × 1（16 幀）。預覽使用固定的 180 ms 基準時間乘以重複倍數，不代表實際 CPU 播放速度。
 - `downloads/` 放使用者可直接匯入的個別 Runner ZIP；`previews/` 放 README 展示用 GIF；請將兩者一併 commit 讓 GitHub 首頁可直接使用。
 - `python scripts/build.py --check` 不修改檔案，會檢查 ZIP 內部檔名與順序、CRC、PNG 是否符合尺寸與透明背景、檔案是否與相應標準素材完全相同、metadata 與 GIF 動畫時序。
 

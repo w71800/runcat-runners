@@ -8,14 +8,14 @@ Original animated animals for the macOS menu bar, made for [RunCat Neo](https://
 
 Inspired by the American woodcock's characteristic rocking walk: alternate steps, plant the foot, lower and shift the body, then rise again. No jumping.
 
-**Start with Classic Smooth or Rounded** for a smoother walk, or choose Pixel/Storybook for the longer very-slow cycle.
+**Choose your favorite illustration style.** Classic, Pixel and Storybook feature synchronized moving ground; Rounded retains its existing animation.
 
 | Preview | Edition | Download |
 | --- | --- | --- |
-| ![Classic smooth woodcock](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | Classic · Smooth (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
+| ![Classic smooth woodcock](runners/american-woodcock/previews/american-woodcock-classic-smooth.gif) | Classic · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-classic-smooth.zip?raw=true) |
 | ![Rounded woodcock](runners/american-woodcock/previews/american-woodcock-rounded.gif) | Rounded · Gallery (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-rounded.zip?raw=true) |
-| ![Pixel woodcock](runners/american-woodcock/previews/american-woodcock-pixel.gif) | Pixel art · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
-| ![Storybook woodcock](runners/american-woodcock/previews/american-woodcock-storybook.gif) | Storybook · Very slow (24 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
+| ![Pixel woodcock](runners/american-woodcock/previews/american-woodcock-pixel.gif) | Pixel art · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-pixel.zip?raw=true) |
+| ![Storybook woodcock](runners/american-woodcock/previews/american-woodcock-storybook.gif) | Storybook · Ground (16 frames) | [ZIP](runners/american-woodcock/downloads/american-woodcock-storybook.zip?raw=true) |
 
 The previews are enlarged 4× and run at fixed demonstration speeds. Actual playback in RunCat Neo depends on CPU usage and app behavior.
 
@@ -29,10 +29,10 @@ This collection is made for RunCat Neo's custom-runner ZIP format. It does not m
 
 ## Animation specs
 
-- Transparent, non-interlaced PNG frames: 68 × 36 px for Rounded (the official Gallery version); 66 × 36 px for the other editions.
-- Classic Smooth and Rounded have 16 distinct poses per cycle (eight per leg).
-- Pixel and Storybook retain eight original poses, repeated three times for a 24-frame cycle.
-- The 16-frame editions add intermediate rocking poses; the pixel edition uses a 33 × 18 logical pixel grid at 2× scale.
+- Transparent, non-interlaced PNGs: Classic 65 × 36, Pixel 62 × 36, Storybook 65 × 36, Rounded 68 × 36 px.
+- All four editions use 16 distinct poses per cycle (eight per leg).
+- Classic, Pixel and Storybook use moving ground synchronized with planted feet.
+- Pixel uses a 31 × 18 logical pixel grid at 2× scale.
 
 ## Source and development
 

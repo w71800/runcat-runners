@@ -1,18 +1,14 @@
-# American Woodcock — Runner Gallery Edition
+# American Woodcock — Ground Sync Collection
 
-The Rounded edition is now synchronized with the version accepted into the official RunCat Neo Runner Gallery. It retains the distinctive 16-pose rocking gait, with a tighter 68 × 36 canvas and slightly longer legs for better menu bar visibility.
+Classic, Pixel and Storybook now use 16 distinct poses, a tightly fitted canvas, and backward-moving ground synchronized with planted feet. The Rounded edition is unchanged.
 
-Classic Smooth, Pixel and Storybook are unchanged.
+| Download | Frames | Dimensions |
+| --- | ---: | --- |
+| american-woodcock-classic-smooth.zip | 16 | 65 × 36 |
+| american-woodcock-rounded.zip | 16 | 68 × 36 |
+| american-woodcock-pixel.zip | 16 | 62 × 36 |
+| american-woodcock-storybook.zip | 16 | 65 × 36 |
 
-| File | Edition | Frames | Dimensions |
-| --- | --- | ---: | --- |
-| american-woodcock-classic-smooth.zip | Classic · Smooth | 16 | 66 × 36 |
-| american-woodcock-rounded.zip | Rounded · Gallery | 16 | 68 × 36 |
-| american-woodcock-pixel.zip | Pixel art · Very slow | 24 | 66 × 36 |
-| american-woodcock-storybook.zip | Storybook · Very slow | 24 | 66 × 36 |
+The download names remain the same. Actual playback depends on RunCat Neo and CPU usage.
 
-Download a ZIP and import it directly into RunCat Neo. Actual animation speed depends on CPU usage.
-
----
-
-圓潤版已同步為官方 Runner Gallery 接受的版本：保留 16 幀特色搖擺步態，更緊湊的畫布與稍長的腿部，改善選單列中的可讀性。其餘三款版本維持不變。
+經典、像素、繪本三款更新為緊湊地面版，具有 16 個獨立姿勢與腳掌同步的移動地面。圓潤版保留不變。
